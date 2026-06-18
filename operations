@@ -1,0 +1,37 @@
+#A Dictionary is a collection of data stored in key-value pairs.
+#Dictionaries are ordered (Python 3.7+).
+#They are mutable (can be changed).
+#Keys must be unique.
+#Values can be duplicated.
+
+#Creating a Dictionary
+student = {
+    "name": "Shravani",
+    "roll_no": 101,
+    "marks": 85
+}
+print(student)
+
+#Accessing Values
+student = {"name": "Shravani", "marks": 85}
+print(student["name"])
+print(student["marks"])
+
+#Adding a New Item
+student = {"name": "Shravani"}
+student["marks"] = 85
+print(student)
+
+#Updating a Value
+student = {"name": "Shravani", "marks": 85}
+student["marks"] = 90
+print(student)
+
+#Removing an Item (pop())
+student = {"name": "Shravani", "marks": 85}
+student.pop("marks")
+print(student)
+
+#Length of Dictionary (len())
+student = {"name": "Shravani", "marks": 85}
+print(len(student))
